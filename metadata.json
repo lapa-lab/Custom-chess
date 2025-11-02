@@ -1,0 +1,5 @@
+{
+  "name": "Custom Chess",
+  "description": "A custom variant of chess implemented in React and TypeScript, featuring a unique 'wall' mechanic for rooks and a Minimax AI opponent. This application recreates a vanilla JavaScript chess game with a modern frontend stack.",
+  "requestFramePermissions": []
+}
